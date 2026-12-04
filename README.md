@@ -1,4 +1,4 @@
-# dpibreak — yerel DPI asma aracı
+# dpibreak — yerel DPI aşma aracı
 
 Harici VPN sunucusu kullanmadan, yalnızca bu bilgisayarda çalışan bir DPI
 (Deep Packet Inspection) aşma ve yerel proxy aracı. Go ile yazılmıştır.
