@@ -1,0 +1,10 @@
+{
+  "exe": "C:\\Users\\alper\\Downloads\\dpibreak\\dpibreak.exe",
+  "mode": "auto",
+  "frag": "4",
+  "proxy": "127.0.0.1:8890",
+  "dns": "127.0.0.1:5354",
+  "sysproxy": true,
+  "autostart": true,
+  "minimize_on_close": false
+}

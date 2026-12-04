@@ -1,0 +1,1 @@
+baslatma hatasi: app: start dns resolver: doh: listen udp: listen udp 127.0.0.1:5353: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
